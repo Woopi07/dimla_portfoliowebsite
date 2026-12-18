@@ -13,7 +13,7 @@ const CATEGORIES = [
     color: "red",
     cover: "net-crimping-desk.jpg",
     text: "Measured, cut and crimped RJ45 network cables, tested them with a cable tester and tone tracer, and helped patch and mount switches.",
-    tags: ["rj45 crimping", "cable testing", "switch patching"],
+    tags: ["RJ45 crimping", "Cable testing", "Switch patching"],
   },
   {
     id: "server",
@@ -21,7 +21,7 @@ const CATEGORIES = [
     color: "navy",
     cover: "srv-rack-dusting-1.jpg",
     text: "Did preventive maintenance on the server cabinet and network rack: dusting the router, switches and NAS, cleaning fans and checking UPS status.",
-    tags: ["preventive maintenance", "ups check", "nas & switches"],
+    tags: ["Preventive maintenance", "UPS check", "NAS & switches"],
   },
   {
     id: "hardware",
@@ -29,7 +29,7 @@ const CATEGORIES = [
     color: "teal",
     cover: "hw-printer-diagnostics.jpg",
     text: "Unboxed and set up new printers, cleared paper jams, opened up units for repair, and cleaned, inspected and reassembled desktop PCs.",
-    tags: ["printer setup", "pc cleaning", "pc assembly"],
+    tags: ["Printer setup", "PC cleaning", "PC assembly"],
   },
   {
     id: "systems",
@@ -37,7 +37,7 @@ const CATEGORIES = [
     color: "sky",
     cover: "sys-network-config.jpg",
     text: "Checked network settings in Command Prompt, used the router admin page, monitored print jobs, kept the IT inventory in Excel and wrote weekly reports.",
-    tags: ["ipconfig", "router admin", "excel inventory"],
+    tags: ["ipconfig", "Router admin", "Excel inventory"],
   },
   {
     id: "events",
@@ -45,7 +45,7 @@ const CATEGORIES = [
     color: "red",
     cover: "evt-projector-setup-1.jpg",
     text: "Prepared and tested the laptop, projector and screen for a company gathering in the warehouse, and packed the equipment up after.",
-    tags: ["av setup", "projector", "on-site support"],
+    tags: ["AV setup", "Projector", "On-site support"],
   },
 ];
 
@@ -138,9 +138,9 @@ $("#workGrid").innerHTML = CATEGORIES.map((c, i) => {
 }).join("");
 
 /* Gallery + filters */
-const filters = [{ id: "all", title: "all" }, ...CATEGORIES, { id: "milestone", title: "milestone" }];
+const filters = [{ id: "all", title: "All" }, ...CATEGORIES, { id: "milestone", title: "Milestone" }];
 $("#filters").innerHTML = filters
-  .map((f, i) => `<button role="tab" aria-selected="${i === 0}" data-filter="${f.id}">${f.title}</button>`)
+  .map((f, i) => `<button role="tab" aria-selected="${i === 0}" data-filter="${f.id}">${f.title[0].toUpperCase() + f.title.slice(1)}</button>`)
   .join("");
 
 let visible = PHOTOS;
