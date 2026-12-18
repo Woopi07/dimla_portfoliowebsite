@@ -72,7 +72,13 @@ h1, h2, h3 {
   font-size: 1.35rem;
   color: #fff;
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: -0.02em;
 }
+.nav__brand img { width: 36px; height: 36px; transition: transform 0.3s; }
+.nav__brand:hover img { transform: rotate(-8deg); }
 .nav__links { display: flex; gap: 6px; align-items: center; }
 .nav__links a {
   color: var(--sky);
@@ -154,7 +160,22 @@ h1, h2, h3 {
   color: #fff;
   font-size: clamp(1rem, 2vw, 1.25rem);
 }
-.hero__pill span { color: var(--red); }
+.hero__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.hero__pill-sep { width: 1.5px; height: 1.1em; background: rgba(193, 220, 239, 0.45); }
+.hero__pill-year {
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 0.72em;
+  letter-spacing: 0.16em;
+  color: var(--sky);
+}
 .hero__sub { color: var(--sky); opacity: 0.8; margin: 18px 0 30px; }
 .hero__actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
