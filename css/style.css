@@ -644,3 +644,36 @@ a.doc:hover { transform: translateY(-5px); box-shadow: 6px 6px 0 var(--red); }
   .lightbox__nav--prev { left: calc(50% - 64px); }
   .lightbox__nav--next { right: calc(50% - 64px); }
 }
+
+/* =========================================================
+   Uppercase styling (headings, labels, buttons, tags)
+   Body paragraphs, emails and links stay in normal case.
+   ========================================================= */
+h1, h2, h3,
+.nav__brand span,
+.nav__links a,
+.hero__kicker,
+.btn,
+.tab,
+.entry__date,
+.chips li,
+.filters button,
+.work__count,
+.work__num,
+.gallery__cap em,
+.doc p,
+.doc__status,
+.lightbox figcaption em,
+.stats span {
+  text-transform: uppercase;
+}
+h1, h2, h3, .hero__kicker, .tab { letter-spacing: -0.01em; }
+.nav__links a, .btn, .chips li, .filters button, .doc__status { letter-spacing: 0.04em; }
+.nav__links a { font-size: 0.88rem; }
+.btn { font-size: 0.92rem; }
+.chips li, .filters button { font-size: 0.78rem; }
+.hero__kicker { font-size: clamp(1.6rem, 5vw, 3.8rem); }
+.about__intro h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.1; }
+.work__body h3 { font-size: 1.4rem; }
+.section__title { font-size: clamp(2.1rem, 5.4vw, 4rem); }
+.footer h2 { font-size: clamp(2.2rem, 7vw, 5.2rem); }
